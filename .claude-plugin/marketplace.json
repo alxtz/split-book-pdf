@@ -1,0 +1,7 @@
+{
+  "name": "split-book-pdf",
+  "owner": { "name": "alxtz" },
+  "plugins": [
+    { "name": "split-book-pdf", "source": "./", "description": "Split a textbook PDF into one file per chapter." }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "split-book-pdf",
+  "description": "Split a textbook PDF into one file per chapter. Claude reads the book to decide the cuts; a small script carries them out and checks the result.",
+  "version": "0.2.0",
+  "author": { "name": "alxtz" },
+  "homepage": "https://github.com/alxtz/split-book-pdf",
+  "repository": "https://github.com/alxtz/split-book-pdf",
+  "license": "MIT",
+  "keywords": ["pdf", "textbook", "chapters", "split"]
+}
